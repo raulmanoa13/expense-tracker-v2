@@ -2,7 +2,12 @@
 
 A decentralized expense tracking application that leverages Ethereum smart contracts to securely store financial records on-chain. The application provides a modern dashboard with real-time analytics, transaction history, and interactive charts powered by React and Chart.js.
 
+## 📸 Application Preview
+
+![Dashboard](screenshots/dashboard.png)
+
 ---
+
 
 ## 🚀 Features
 
